@@ -7,8 +7,9 @@
 > 현재 Full-stack 개발 직무를 담당하고 있습니다. <br>
 
 ### Follow Me
-#### [![velog](https://img.shields.io/badge/Velog-20C997.svg?&style=for-the-badge&logo=Velog&logoColor=white)](https://velog.io/@inwoo2ya/)
-[![Velog's GitHub stats](https://velog-readme-stats.vercel.app/api?name=inwoo2ya&color=dark)](https://velog.io/@inwoo2ya/)
+[![velog](https://img.shields.io/badge/Velog-20C997.svg?&style=for-the-badge&logo=Velog&logoColor=white)](https://velog.io/@inwoo2ya/)
+[![Portfolio Site](https://img.shields.io/badge/Portfolio_Site-111827?style=for-the-badge&logo=githubpages&logoColor=white)](https://inwoo2ya.github.io/)
+[![Portfolio PDF](https://img.shields.io/badge/Portfolio_PDF-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://github.com/inwoo2ya/inwoo2ya/blob/main/2026-12_%E1%84%8B%E1%85%B5%E1%84%8B%E1%85%B5%E1%86%AB%E1%84%8B%E1%85%AE_%E1%84%80%E1%85%A2%E1%84%87%E1%85%A1%E1%86%AF%E1%84%8C%E1%85%A1_%E1%84%91%E1%85%A9%E1%84%90%E1%85%B3%E1%84%91%E1%85%A9%E1%86%AF%E1%84%85%E1%85%B5%E1%84%8B%E1%85%A9.pdf)
 ## Skills
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=inwoo2ya)](https://github.com/anuraghazra/github-readme-stats)
 
